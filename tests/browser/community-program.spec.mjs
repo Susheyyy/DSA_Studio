@@ -26,7 +26,7 @@ test("the footer offers a quiet entry into the community program", async ({ page
 
   await page.getByRole("link", { name: "Leaderboard", exact: true }).click();
   await expect(
-    page.getByRole("heading", { name: "Community leaderboard", level: 2, exact: true }),
+    page.getByRole("heading", { name: "Community rankings", level: 2, exact: true }),
   ).toBeVisible();
   await expect(page.getByRole("navigation", { name: "Leaderboard role" })).toBeVisible();
   await expect(page.getByRole("button", { name: "Continue with GitHub" })).toHaveCount(0);
